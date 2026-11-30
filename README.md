@@ -37,35 +37,36 @@ If you choose to install tools charts:
 - Dragonfly
 - Valkey
 
-### Redis access
+### Redis and Valkey access
 
-Redis uses a `ClusterIP` Service and password authentication as user `default`.
+Redis and Valkey each use a `ClusterIP` Service and password authentication as user `default`.
 The chart generates a password in Secret `credential-redis` (key `REDIS_PASSWORD`)
-and reuses it on subsequent Helm upgrades.
+and reuses it on subsequent Helm upgrades. Both services share this Secret.
 
 On OpenShift, the chart automatically configures TLS and a passthrough Route.
 It copies the default IngressController's certificate and private key from
 `openshift-ingress` into Secret `redis-route-tls` in `tools.namespace` and runs
-`redis-server` directly with TLS and password command-line options. If no custom
+`redis-server` / `valkey-server` directly with TLS and password command-line options. If no custom
 `defaultCertificate` is configured, it uses `router-certs-default`. No new CA or
 certificate is generated.
 
 The Route hostname is always
-`redis.<apps domain>`, using `spec.domain` from `Ingress.config.openshift.io/cluster`.
+`redis.<apps domain>` or `valkey.<apps domain>`, using `spec.domain` from `Ingress.config.openshift.io/cluster`.
 Rendering requires cluster access and permission to read the Ingress configuration,
 default IngressController, and its certificate Secret. Use
 `helm template --dry-run=server` to preview; the output includes the private key.
 
-After the router certificate renews, run a Helm upgrade to refresh Redis's copy.
-A certificate checksum triggers a Redis rollout when the copy changes. Redis uses
-ephemeral storage, so restarting it loses its counters.
+After the router certificate renews, run a Helm upgrade to refresh the shared copy.
+A certificate checksum triggers both Deployments to roll out when the copy changes.
+Both use ephemeral storage, so restarting them loses their counters.
 
-Clients connect to `rediss://default:<password>@redis.<apps domain>:443`, must send the
-hostname as TLS SNI, and must trust the certificate issuer. The Route passes TLS
-through to Redis, which serves the copied certificate. On non-OpenShift clusters,
-Redis uses password-authenticated plaintext TCP internally, with no Route.
-Testsuite Redis URL configuration must be updated explicitly: its current
-LoadBalancer discovery does not discover this Route or its credentials.
+Clients connect to `rediss://default:<password>@redis.<apps domain>:443` or
+`rediss://default:<password>@valkey.<apps domain>:443`, must send the hostname as
+TLS SNI, and must trust the certificate issuer. Each Route passes TLS through to
+its server, which serves the shared certificate. On non-OpenShift clusters, both
+use password-authenticated plaintext TCP internally, with no Route. The testsuite
+automatically discovers the respective Route or internal Service and shared credentials.
+The shared Secrets are created when either Redis or Valkey is enabled.
 
 If these Redis resources were previously created manually, Helm must adopt
 `credential-redis`, `redis-route-tls`, and the `redis` Route on
