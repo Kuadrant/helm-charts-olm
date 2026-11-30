@@ -3,7 +3,7 @@ entries:
   kuadrant-instances:
   - apiVersion: v2
     appVersion: 1.6.1-rc4-k-v4.22
-    created: "2026-11-30T10:41:23.625727149Z"
+    created: "2026-11-30T12:50:43.004562767Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 2662130cffb2651dd7f85c06c40f749db37fe0c3ed25c9e85e5843bb76cfcb92
     name: kuadrant-instances
@@ -13,7 +13,7 @@ entries:
     version: 1.6.1-rc4-k-v4.22
   - apiVersion: v2
     appVersion: 1.6.0-rc2-k-v4.22
-    created: "2026-11-30T10:41:23.625453144Z"
+    created: "2026-11-30T12:50:43.00358649Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: bc008ec95db377fb123ac913d1c22ad893e6bfe0fa0aa979789094e51aab8a0f
     name: kuadrant-instances
@@ -23,7 +23,7 @@ entries:
     version: 1.6.0-rc2-k-v4.22
   - apiVersion: v2
     appVersion: 1.6.0-rc1-k-v4.22
-    created: "2026-11-30T10:41:23.625184858Z"
+    created: "2026-11-30T12:50:43.003230706Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 72a8c2c77edded6323068e138cab162d798891501aa4282605f27ea16b6f8623
     name: kuadrant-instances
@@ -32,8 +32,18 @@ entries:
     - kuadrant-instances-1.6.0-rc1-k-v4.22.tgz
     version: 1.6.0-rc1-k-v4.22
   - apiVersion: v2
+    appVersion: 1.5.5-rc2-k-v4.22
+    created: "2026-11-30T12:50:43.00287303Z"
+    description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
+    digest: 69abaebe2cda1ea1b3665608cc0ee1442b5a710e28330993706509fd0f263e2f
+    name: kuadrant-instances
+    type: application
+    urls:
+    - kuadrant-instances-1.5.5-rc2-k-v4.22.tgz
+    version: 1.5.5-rc2-k-v4.22
+  - apiVersion: v2
     appVersion: 1.5.4-rc1-k-v4.21
-    created: "2026-11-30T10:41:23.624932386Z"
+    created: "2026-11-30T12:50:43.00252667Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: db239d465f018a145a70c30a621c18f1b3dc8cc27018f0f85f99bfa2bce49f1f
     name: kuadrant-instances
@@ -43,7 +53,7 @@ entries:
     version: 1.5.4-rc1-k-v4.21
   - apiVersion: v2
     appVersion: 1.5.3-rc1-k-v4.22
-    created: "2026-11-30T10:41:23.62467086Z"
+    created: "2026-11-30T12:50:43.002169064Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 62ac2d404c117473ac5a85123a7f08d9b6605788b18ebf4d91f90d3cada81532
     name: kuadrant-instances
@@ -53,7 +63,7 @@ entries:
     version: 1.5.3-rc1-k-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc7-r-v4.22
-    created: "2026-11-30T10:41:23.624428654Z"
+    created: "2026-11-30T12:50:43.001853079Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 777f41ba8eec8bbfdab97ca4c12b30ddbb22422ac51478b742021cca0876ce7e
     name: kuadrant-instances
@@ -63,7 +73,7 @@ entries:
     version: 1.5.0-rc7-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc7-r-v4.21
-    created: "2026-11-30T10:41:23.624172636Z"
+    created: "2026-11-30T12:50:43.001516804Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 84cd5cfbda158cc807e626b11b37c0bd6c9d9ecbb03ddb0cc3764468456bb8ab
     name: kuadrant-instances
@@ -73,7 +83,7 @@ entries:
     version: 1.5.0-rc7-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc7-r-v4.20
-    created: "2026-11-30T10:41:23.623901486Z"
+    created: "2026-11-30T12:50:43.001151937Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 1a12a0f9afe112dd7eaef64e7c0659c4a42d7ca3c30693ef49eb54df61783aa3
     name: kuadrant-instances
@@ -83,7 +93,7 @@ entries:
     version: 1.5.0-rc7-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc6-r-v4.22
-    created: "2026-11-30T10:41:23.623622574Z"
+    created: "2026-11-30T12:50:43.00078066Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: f2ce0409dd64d86e68b8a353daabf5dc0a5ea2130b1c621a666a34db5a0d8253
     name: kuadrant-instances
@@ -93,7 +103,7 @@ entries:
     version: 1.5.0-rc6-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc6-r-v4.21
-    created: "2026-11-30T10:41:23.623336511Z"
+    created: "2026-11-30T12:50:43.000426909Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 9366b083fbcc1f7472ee0bcc288b22f7bbab9b1e439e35a759da95b0bbf4a831
     name: kuadrant-instances
@@ -103,7 +113,7 @@ entries:
     version: 1.5.0-rc6-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc6-r-v4.20
-    created: "2026-11-30T10:41:23.62302557Z"
+    created: "2026-11-30T12:50:43.000049424Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 1380cc8ef09ff5831cd1246c59262068bd3ce709dc1ba7792abe17b8f88590a7
     name: kuadrant-instances
@@ -113,7 +123,7 @@ entries:
     version: 1.5.0-rc6-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc5-r-v4.22
-    created: "2026-11-30T10:41:23.622669191Z"
+    created: "2026-11-30T12:50:42.999685518Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 22d8bf063e9f8dd89491a9b3b88ddba28377dbe0dffc7e47faec17a81f758215
     name: kuadrant-instances
@@ -123,7 +133,7 @@ entries:
     version: 1.5.0-rc5-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc5-r-v4.21
-    created: "2026-11-30T10:41:23.621885764Z"
+    created: "2026-11-30T12:50:42.999045125Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 931a70260593560425f3a5047695db6385d3c1b3be286a51e2747e6ad25247bc
     name: kuadrant-instances
@@ -133,7 +143,7 @@ entries:
     version: 1.5.0-rc5-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc5-r-v4.20
-    created: "2026-11-30T10:41:23.621630027Z"
+    created: "2026-11-30T12:50:42.998182576Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 5a81795b35d757bbcf68bb4ce4a26ef4f28c05041df558142b099c53965006dd
     name: kuadrant-instances
@@ -143,7 +153,7 @@ entries:
     version: 1.5.0-rc5-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc4-r-v4.22
-    created: "2026-11-30T10:41:23.62138052Z"
+    created: "2026-11-30T12:50:42.997833672Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: a4fc53cc1a95de3ec73414bf325e0e3afc13223d13411dc02a33f60bd849aa06
     name: kuadrant-instances
@@ -153,7 +163,7 @@ entries:
     version: 1.5.0-rc4-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc4-r-v4.21
-    created: "2026-11-30T10:41:23.621116721Z"
+    created: "2026-11-30T12:50:42.997464599Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: b33acfa3011141b86b10a5a532c16731cb1bb3da454666f6e3e799cfdc4ea1eb
     name: kuadrant-instances
@@ -163,7 +173,7 @@ entries:
     version: 1.5.0-rc4-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc4-r-v4.20
-    created: "2026-11-30T10:41:23.620847503Z"
+    created: "2026-11-30T12:50:42.997102085Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 4ed61c35dbecaac9decd0e3735e61cd848dce4d5892b36b1345b43f2a541418e
     name: kuadrant-instances
@@ -173,7 +183,7 @@ entries:
     version: 1.5.0-rc4-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc3-r-v4.22
-    created: "2026-11-30T10:41:23.620580629Z"
+    created: "2026-11-30T12:50:42.996753602Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 47d7ddb828ef4d34619d5d8089ee30f483f392dc5204090b312da110950b9ec6
     name: kuadrant-instances
@@ -183,7 +193,7 @@ entries:
     version: 1.5.0-rc3-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc3-r-v4.21
-    created: "2026-11-30T10:41:23.62031714Z"
+    created: "2026-11-30T12:50:42.996378681Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 604d9d59696b8739f572b07805651c2a0daa3b7c55919b689c6603ac14beb7d1
     name: kuadrant-instances
@@ -193,7 +203,7 @@ entries:
     version: 1.5.0-rc3-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc3-r-v4.20
-    created: "2026-11-30T10:41:23.620053962Z"
+    created: "2026-11-30T12:50:42.995999272Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 8345df2a5b54adb8b6039fee222cbdd70042c5ed6db642ed5bce5b30ad98e7b7
     name: kuadrant-instances
@@ -203,7 +213,7 @@ entries:
     version: 1.5.0-rc3-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc2-r-v4.22
-    created: "2026-11-30T10:41:23.619745635Z"
+    created: "2026-11-30T12:50:42.995618972Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 95cbc526ddd3b401397727715f8b0f26aaa63aecf4f53b7effab64c18eeebade
     name: kuadrant-instances
@@ -213,7 +223,7 @@ entries:
     version: 1.5.0-rc2-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc2-r-v4.21
-    created: "2026-11-30T10:41:23.6194114Z"
+    created: "2026-11-30T12:50:42.995210331Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 40e42f640636888388fe98c69c3b131adcec3a7cfe9761ba91ae1e0274079f0b
     name: kuadrant-instances
@@ -223,7 +233,7 @@ entries:
     version: 1.5.0-rc2-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc2-r-v4.20
-    created: "2026-11-30T10:41:23.61888963Z"
+    created: "2026-11-30T12:50:42.99482925Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 6aa6d8759b4f8a9c3227ad5ae58632c2d21822910cb0ece6dd27058af3f8872c
     name: kuadrant-instances
@@ -233,7 +243,7 @@ entries:
     version: 1.5.0-rc2-r-v4.20
   - apiVersion: v2
     appVersion: 1.4.7-rc1-k-v4.21
-    created: "2026-11-30T10:41:23.618448412Z"
+    created: "2026-11-30T12:50:42.994438855Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 7a4e6211fd561655c05fa3851dec375b8edde8d798ba6351ac557bb170016125
     name: kuadrant-instances
@@ -243,7 +253,7 @@ entries:
     version: 1.4.7-rc1-k-v4.21
   - apiVersion: v2
     appVersion: 1.4.6-k-v4.22
-    created: "2026-11-30T10:41:23.617593609Z"
+    created: "2026-11-30T12:50:42.994017565Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: fc5e0e947b44504c1a15299b4ab2443e583b28b0bc1f12b7bd4e7f2c9ff974fb
     name: kuadrant-instances
@@ -253,7 +263,7 @@ entries:
     version: 1.4.6-k-v4.22
   - apiVersion: v2
     appVersion: 1.4.4-rc1-r-v4.22
-    created: "2026-11-30T10:41:23.617314336Z"
+    created: "2026-11-30T12:50:42.99296392Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 3880aac7159a2092189e20e1ff23159fe6e648526e05ef97f02626362a2db7ef
     name: kuadrant-instances
@@ -263,7 +273,7 @@ entries:
     version: 1.4.4-rc1-r-v4.22
   - apiVersion: v2
     appVersion: 1.4.3-rc3-r-v4.22
-    created: "2026-11-30T10:41:23.61705241Z"
+    created: "2026-11-30T12:50:42.992556911Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 87e695435d08b75af14a45c5a68b27eb0c1238d1a72161f7acbf6ad1ae45df04
     name: kuadrant-instances
@@ -273,7 +283,7 @@ entries:
     version: 1.4.3-rc3-r-v4.22
   - apiVersion: v2
     appVersion: 1.4.3-rc2-r-v4.22
-    created: "2026-11-30T10:41:23.616789502Z"
+    created: "2026-11-30T12:50:42.992207947Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 514044a80e9b0263218c9a0b279ae44229ba1d8b6882d0d970fa685f2ec54ddc
     name: kuadrant-instances
@@ -283,7 +293,7 @@ entries:
     version: 1.4.3-rc2-r-v4.22
   - apiVersion: v2
     appVersion: 1.4.3-rc1-r-v4.22
-    created: "2026-11-30T10:41:23.616526854Z"
+    created: "2026-11-30T12:50:42.991809721Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: ca9a994c52259fdafbcf0d7e295bed060e65b8eb8607ca57986f78f7478e68ea
     name: kuadrant-instances
@@ -293,7 +303,7 @@ entries:
     version: 1.4.3-rc1-r-v4.22
   - apiVersion: v2
     appVersion: 1.3.7-rc1-r-v4.21
-    created: "2026-11-30T10:41:23.61625935Z"
+    created: "2026-11-30T12:50:42.99145559Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: bc038745d3842c62506a11264bd4e360ce50c7a6c6fbf4104264781cab870b36
     name: kuadrant-instances
@@ -303,7 +313,7 @@ entries:
     version: 1.3.7-rc1-r-v4.21
   - apiVersion: v2
     appVersion: 0.0.0
-    created: "2026-11-30T10:41:23.615976692Z"
+    created: "2026-11-30T12:50:42.991073958Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (instances)
     digest: 1b00d6f23ee1900992a7f8adf4eba7010e4136c2c1a146a62572a20056055864
     name: kuadrant-instances
@@ -314,7 +324,7 @@ entries:
   kuadrant-operators:
   - apiVersion: v2
     appVersion: 1.6.1-rc4-k-v4.22
-    created: "2026-11-30T10:41:23.809626211Z"
+    created: "2026-11-30T12:50:43.247074779Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 6f427212dd484346af30a9123185ea07ce6a1e910008c7e133f87b8c5fd8cdbe
     name: kuadrant-operators
@@ -324,7 +334,7 @@ entries:
     version: 1.6.1-rc4-k-v4.22
   - apiVersion: v2
     appVersion: 1.6.0-rc2-k-v4.22
-    created: "2026-11-30T10:41:23.804159088Z"
+    created: "2026-11-30T12:50:43.240177867Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: d0723703c52bcd95f820fd1173741ba481ebf648195705e2a2d37fb7d6324b1c
     name: kuadrant-operators
@@ -334,7 +344,7 @@ entries:
     version: 1.6.0-rc2-k-v4.22
   - apiVersion: v2
     appVersion: 1.6.0-rc1-k-v4.22
-    created: "2026-11-30T10:41:23.798684864Z"
+    created: "2026-11-30T12:50:43.233103524Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 818c3fe41ecb03cb043f1c5a894f2c26b6fcf133cdfdcdd40f8ad150eb5d9310
     name: kuadrant-operators
@@ -343,8 +353,18 @@ entries:
     - kuadrant-operators-1.6.0-rc1-k-v4.22.tgz
     version: 1.6.0-rc1-k-v4.22
   - apiVersion: v2
+    appVersion: 1.5.5-rc2-k-v4.22
+    created: "2026-11-30T12:50:43.225024979Z"
+    description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
+    digest: c250d492fa6c64c18831f12ff3cca8383ba45704b2937e4f89c51da0335faddf
+    name: kuadrant-operators
+    type: application
+    urls:
+    - kuadrant-operators-1.5.5-rc2-k-v4.22.tgz
+    version: 1.5.5-rc2-k-v4.22
+  - apiVersion: v2
     appVersion: 1.5.4-rc1-k-v4.21
-    created: "2026-11-30T10:41:23.793125481Z"
+    created: "2026-11-30T12:50:43.216726469Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 9fc0ef776c9cfb40bf1c23924e3aa226dec74438ed1f9147c25f7928e0ada2bf
     name: kuadrant-operators
@@ -354,7 +374,7 @@ entries:
     version: 1.5.4-rc1-k-v4.21
   - apiVersion: v2
     appVersion: 1.5.3-rc1-k-v4.22
-    created: "2026-11-30T10:41:23.787487971Z"
+    created: "2026-11-30T12:50:43.209416649Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 35b8d9c6ef8c0b62a5398cd8155a3b037b3f52d45640771ce950a58bc7cc018d
     name: kuadrant-operators
@@ -364,7 +384,7 @@ entries:
     version: 1.5.3-rc1-k-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc7-r-v4.22
-    created: "2026-11-30T10:41:23.781873163Z"
+    created: "2026-11-30T12:50:43.200917579Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 8aef3ade6da954d42f1dc4bdc2aa1f972a12d3563989d4990123721a531e5ea9
     name: kuadrant-operators
@@ -374,7 +394,7 @@ entries:
     version: 1.5.0-rc7-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc7-r-v4.21
-    created: "2026-11-30T10:41:23.776311156Z"
+    created: "2026-11-30T12:50:43.193070534Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: b6912bf4c95e294f4a8fbe76c1833011db1cd0ef4284ee73b18d0d0308f5c56c
     name: kuadrant-operators
@@ -384,7 +404,7 @@ entries:
     version: 1.5.0-rc7-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc7-r-v4.20
-    created: "2026-11-30T10:41:23.770708954Z"
+    created: "2026-11-30T12:50:43.185024345Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 8042f88cdeb97d35d7242862805d27ab32e86766287b338970caafc6a6fc66ef
     name: kuadrant-operators
@@ -394,7 +414,7 @@ entries:
     version: 1.5.0-rc7-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc6-r-v4.22
-    created: "2026-11-30T10:41:23.764862521Z"
+    created: "2026-11-30T12:50:43.177381796Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: c22242da4b42a1dc99a7774e47e3015c2ec3a2970d9bdba52021579db9a333e4
     name: kuadrant-operators
@@ -404,7 +424,7 @@ entries:
     version: 1.5.0-rc6-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc6-r-v4.21
-    created: "2026-11-30T10:41:23.759127763Z"
+    created: "2026-11-30T12:50:43.169395941Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: d67ebec8c9e1f38a59743b20fe9a8ef089c78bdaf73b5a5eaef9aa0ad97259d4
     name: kuadrant-operators
@@ -414,7 +434,7 @@ entries:
     version: 1.5.0-rc6-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc6-r-v4.20
-    created: "2026-11-30T10:41:23.753457653Z"
+    created: "2026-11-30T12:50:43.158929225Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: b930c66d95ad123f3055d862b1f31095f524d82c0ff49c7b0af7dea953d88b66
     name: kuadrant-operators
@@ -424,7 +444,7 @@ entries:
     version: 1.5.0-rc6-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc5-r-v4.22
-    created: "2026-11-30T10:41:23.747952121Z"
+    created: "2026-11-30T12:50:43.150213506Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: fdded5022b73f3aa29c645d2883ef25ff21d1cea9149f78008a2d07de8192f42
     name: kuadrant-operators
@@ -434,7 +454,7 @@ entries:
     version: 1.5.0-rc5-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc5-r-v4.21
-    created: "2026-11-30T10:41:23.742526006Z"
+    created: "2026-11-30T12:50:43.142988792Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 733f4739ca29ba5286bc3c0dbc5881521942a3a9f86311a1c77d18a8f11cb3c8
     name: kuadrant-operators
@@ -444,7 +464,7 @@ entries:
     version: 1.5.0-rc5-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc5-r-v4.20
-    created: "2026-11-30T10:41:23.737016328Z"
+    created: "2026-11-30T12:50:43.134582077Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: edd731280c823121c7ab58359a1489e74dbff6c1febf01b43d80dba473b692fc
     name: kuadrant-operators
@@ -454,7 +474,7 @@ entries:
     version: 1.5.0-rc5-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc4-r-v4.22
-    created: "2026-11-30T10:41:23.730847798Z"
+    created: "2026-11-30T12:50:43.125487531Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 006b0dbb7c310a4b884e262220b93520c1ce1636070206f9a85a8dde3657f821
     name: kuadrant-operators
@@ -464,7 +484,7 @@ entries:
     version: 1.5.0-rc4-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc4-r-v4.21
-    created: "2026-11-30T10:41:23.724821474Z"
+    created: "2026-11-30T12:50:43.118327972Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 4154026ba7cded9f8c0040de8cfcfdfc92f80dc5b23926113e89442897f6ddea
     name: kuadrant-operators
@@ -474,7 +494,7 @@ entries:
     version: 1.5.0-rc4-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc4-r-v4.20
-    created: "2026-11-30T10:41:23.719560312Z"
+    created: "2026-11-30T12:50:43.111451235Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 4593effa67a30f5874553f19f19b623aea8a7a5ec9fb39a88761c10ee5234306
     name: kuadrant-operators
@@ -484,7 +504,7 @@ entries:
     version: 1.5.0-rc4-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc3-r-v4.22
-    created: "2026-11-30T10:41:23.713807737Z"
+    created: "2026-11-30T12:50:43.104573006Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 87707e679e0d523cd76561b77f40792175102b0a7a28799a3d34d6eb7e14c0b1
     name: kuadrant-operators
@@ -494,7 +514,7 @@ entries:
     version: 1.5.0-rc3-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc3-r-v4.21
-    created: "2026-11-30T10:41:23.708279201Z"
+    created: "2026-11-30T12:50:43.097800797Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 20750baf59ddd3b7606e46121b137d49548c0d7873cda06b3f2142481d64b579
     name: kuadrant-operators
@@ -504,7 +524,7 @@ entries:
     version: 1.5.0-rc3-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc3-r-v4.20
-    created: "2026-11-30T10:41:23.701665518Z"
+    created: "2026-11-30T12:50:43.090974119Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: fa931af1b88c705539ec7a701c20b31d97374094a046da6b699997751a364a92
     name: kuadrant-operators
@@ -514,7 +534,7 @@ entries:
     version: 1.5.0-rc3-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc2-r-v4.22
-    created: "2026-11-30T10:41:23.695726369Z"
+    created: "2026-11-30T12:50:43.084091524Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: ca5f5494da63faa07c3843ab0d85a05bbe53478ec5672029abdf2c2681c46a60
     name: kuadrant-operators
@@ -524,7 +544,7 @@ entries:
     version: 1.5.0-rc2-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc2-r-v4.21
-    created: "2026-11-30T10:41:23.688866127Z"
+    created: "2026-11-30T12:50:43.077309251Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: bead355cc0cb8c6181587ebf4d55e2d9a2220ceee4cd38e4195542cf2bd8b542
     name: kuadrant-operators
@@ -534,7 +554,7 @@ entries:
     version: 1.5.0-rc2-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc2-r-v4.20
-    created: "2026-11-30T10:41:23.682349437Z"
+    created: "2026-11-30T12:50:43.070421472Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: b5ccb03371ac37737ad52daae4b3431aebd0ca70ee5b9860d086a891e98ec3f2
     name: kuadrant-operators
@@ -544,7 +564,7 @@ entries:
     version: 1.5.0-rc2-r-v4.20
   - apiVersion: v2
     appVersion: 1.4.7-rc1-k-v4.21
-    created: "2026-11-30T10:41:23.676033659Z"
+    created: "2026-11-30T12:50:43.063687725Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 8deea5288f8e102571dff96adc09afe8513579c021786f5a30d23b4d5a7d4dcf
     name: kuadrant-operators
@@ -554,7 +574,7 @@ entries:
     version: 1.4.7-rc1-k-v4.21
   - apiVersion: v2
     appVersion: 1.4.6-k-v4.22
-    created: "2026-11-30T10:41:23.67036499Z"
+    created: "2026-11-30T12:50:43.05678826Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 3a66fc80c70cf6bc4f150bff457f3cac9f60cee6019431f6ddba19c2a53bcc43
     name: kuadrant-operators
@@ -564,7 +584,7 @@ entries:
     version: 1.4.6-k-v4.22
   - apiVersion: v2
     appVersion: 1.4.4-rc1-r-v4.22
-    created: "2026-11-30T10:41:23.664813064Z"
+    created: "2026-11-30T12:50:43.0499747Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: ba89fb3480977df723994c463781698db38dd7f53d59036275d9eb2e38a42211
     name: kuadrant-operators
@@ -574,7 +594,7 @@ entries:
     version: 1.4.4-rc1-r-v4.22
   - apiVersion: v2
     appVersion: 1.4.3-rc3-r-v4.22
-    created: "2026-11-30T10:41:23.659323551Z"
+    created: "2026-11-30T12:50:43.043073342Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 03812b9d48614b6271c258ccabfd9fef1cde2671f3986f6448f6c5cb32b92a0e
     name: kuadrant-operators
@@ -584,7 +604,7 @@ entries:
     version: 1.4.3-rc3-r-v4.22
   - apiVersion: v2
     appVersion: 1.4.3-rc2-r-v4.22
-    created: "2026-11-30T10:41:23.653093008Z"
+    created: "2026-11-30T12:50:43.036338014Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: adb28098be5c09e4dcebc7ef9c88af4f478dd5e8618336735f04a91a018a2f66
     name: kuadrant-operators
@@ -594,7 +614,7 @@ entries:
     version: 1.4.3-rc2-r-v4.22
   - apiVersion: v2
     appVersion: 1.4.3-rc1-r-v4.22
-    created: "2026-11-30T10:41:23.646267458Z"
+    created: "2026-11-30T12:50:43.029443089Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: c9ddd59b01c4054c39c365f7aaf3b4effc09c5ee44581206d0c0e44a496dc959
     name: kuadrant-operators
@@ -604,7 +624,7 @@ entries:
     version: 1.4.3-rc1-r-v4.22
   - apiVersion: v2
     appVersion: 1.3.7-rc1-r-v4.21
-    created: "2026-11-30T10:41:23.64009387Z"
+    created: "2026-11-30T12:50:43.020866185Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 83994999ee44ee6ac6ec0d632fd71229d82ce1632a0ad91553c0f809a8c518e7
     name: kuadrant-operators
@@ -614,7 +634,7 @@ entries:
     version: 1.3.7-rc1-r-v4.21
   - apiVersion: v2
     appVersion: 0.0.0
-    created: "2026-11-30T10:41:23.633510056Z"
+    created: "2026-11-30T12:50:43.013469197Z"
     description: A Helm chart deploying Kuadrant/RHCL with dependencies via OLM (operators)
     digest: 8a304a5fe7f269b4ab3bf60ebad3ed16c914ccca7aaf696b6502cafcd9f61e02
     name: kuadrant-operators
@@ -625,7 +645,7 @@ entries:
   tools-instances:
   - apiVersion: v2
     appVersion: 1.6.1-rc4-k-v4.22
-    created: "2026-11-30T10:41:23.877270973Z"
+    created: "2026-11-30T12:50:43.337349964Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -640,7 +660,7 @@ entries:
     version: 1.6.1-rc4-k-v4.22
   - apiVersion: v2
     appVersion: 1.6.0-rc2-k-v4.22
-    created: "2026-11-30T10:41:23.875233634Z"
+    created: "2026-11-30T12:50:43.334914219Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -655,7 +675,7 @@ entries:
     version: 1.6.0-rc2-k-v4.22
   - apiVersion: v2
     appVersion: 1.6.0-rc1-k-v4.22
-    created: "2026-11-30T10:41:23.87336106Z"
+    created: "2026-11-30T12:50:43.331777736Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -669,8 +689,23 @@ entries:
     - tools-instances-1.6.0-rc1-k-v4.22.tgz
     version: 1.6.0-rc1-k-v4.22
   - apiVersion: v2
+    appVersion: 1.5.5-rc2-k-v4.22
+    created: "2026-11-30T12:50:43.329310575Z"
+    dependencies:
+    - condition: tools.vault.enable
+      name: vault
+      repository: https://helm.releases.hashicorp.com
+      version: 0.32.0
+    description: A Helm chart containing tools needed for testing Kuadrant
+    digest: 2e8cbf5fb6abf25ffef8fab5235297e80d8b1365f892008280cf12cf8e7bbc36
+    name: tools-instances
+    type: application
+    urls:
+    - tools-instances-1.5.5-rc2-k-v4.22.tgz
+    version: 1.5.5-rc2-k-v4.22
+  - apiVersion: v2
     appVersion: 1.5.4-rc1-k-v4.21
-    created: "2026-11-30T10:41:23.871040709Z"
+    created: "2026-11-30T12:50:43.326111131Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -685,7 +720,7 @@ entries:
     version: 1.5.4-rc1-k-v4.21
   - apiVersion: v2
     appVersion: 1.5.3-rc1-k-v4.22
-    created: "2026-11-30T10:41:23.869153203Z"
+    created: "2026-11-30T12:50:43.32359699Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -700,7 +735,7 @@ entries:
     version: 1.5.3-rc1-k-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc7-r-v4.22
-    created: "2026-11-30T10:41:23.866740578Z"
+    created: "2026-11-30T12:50:43.321024303Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -715,7 +750,7 @@ entries:
     version: 1.5.0-rc7-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc7-r-v4.21
-    created: "2026-11-30T10:41:23.864840662Z"
+    created: "2026-11-30T12:50:43.317897255Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -730,7 +765,7 @@ entries:
     version: 1.5.0-rc7-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc7-r-v4.20
-    created: "2026-11-30T10:41:23.862508778Z"
+    created: "2026-11-30T12:50:43.315414671Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -745,7 +780,7 @@ entries:
     version: 1.5.0-rc7-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc6-r-v4.22
-    created: "2026-11-30T10:41:23.860641071Z"
+    created: "2026-11-30T12:50:43.31217275Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -760,7 +795,7 @@ entries:
     version: 1.5.0-rc6-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc6-r-v4.21
-    created: "2026-11-30T10:41:23.858362093Z"
+    created: "2026-11-30T12:50:43.309743384Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -775,7 +810,7 @@ entries:
     version: 1.5.0-rc6-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc6-r-v4.20
-    created: "2026-11-30T10:41:23.856453685Z"
+    created: "2026-11-30T12:50:43.306700264Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -790,7 +825,7 @@ entries:
     version: 1.5.0-rc6-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc5-r-v4.22
-    created: "2026-11-30T10:41:23.852701037Z"
+    created: "2026-11-30T12:50:43.304171232Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -805,7 +840,7 @@ entries:
     version: 1.5.0-rc5-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc5-r-v4.21
-    created: "2026-11-30T10:41:23.850815524Z"
+    created: "2026-11-30T12:50:43.301012101Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -820,7 +855,7 @@ entries:
     version: 1.5.0-rc5-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc5-r-v4.20
-    created: "2026-11-30T10:41:23.848481091Z"
+    created: "2026-11-30T12:50:43.298535416Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -835,7 +870,7 @@ entries:
     version: 1.5.0-rc5-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc4-r-v4.22
-    created: "2026-11-30T10:41:23.846624001Z"
+    created: "2026-11-30T12:50:43.295448572Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -850,7 +885,7 @@ entries:
     version: 1.5.0-rc4-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc4-r-v4.21
-    created: "2026-11-30T10:41:23.844381716Z"
+    created: "2026-11-30T12:50:43.292703982Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -865,7 +900,7 @@ entries:
     version: 1.5.0-rc4-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc4-r-v4.20
-    created: "2026-11-30T10:41:23.84246099Z"
+    created: "2026-11-30T12:50:43.290190092Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -880,7 +915,7 @@ entries:
     version: 1.5.0-rc4-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc3-r-v4.22
-    created: "2026-11-30T10:41:23.840032581Z"
+    created: "2026-11-30T12:50:43.286966958Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -895,7 +930,7 @@ entries:
     version: 1.5.0-rc3-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc3-r-v4.21
-    created: "2026-11-30T10:41:23.838172306Z"
+    created: "2026-11-30T12:50:43.284468391Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -910,7 +945,7 @@ entries:
     version: 1.5.0-rc3-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc3-r-v4.20
-    created: "2026-11-30T10:41:23.836243286Z"
+    created: "2026-11-30T12:50:43.281160201Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -925,7 +960,7 @@ entries:
     version: 1.5.0-rc3-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc2-r-v4.22
-    created: "2026-11-30T10:41:23.833825131Z"
+    created: "2026-11-30T12:50:43.278586863Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -940,7 +975,7 @@ entries:
     version: 1.5.0-rc2-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc2-r-v4.21
-    created: "2026-11-30T10:41:23.831911045Z"
+    created: "2026-11-30T12:50:43.275470832Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -955,7 +990,7 @@ entries:
     version: 1.5.0-rc2-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc2-r-v4.20
-    created: "2026-11-30T10:41:23.829570144Z"
+    created: "2026-11-30T12:50:43.27297638Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -970,7 +1005,7 @@ entries:
     version: 1.5.0-rc2-r-v4.20
   - apiVersion: v2
     appVersion: 1.4.7-rc1-k-v4.21
-    created: "2026-11-30T10:41:23.827673994Z"
+    created: "2026-11-30T12:50:43.269696096Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -985,7 +1020,7 @@ entries:
     version: 1.4.7-rc1-k-v4.21
   - apiVersion: v2
     appVersion: 1.4.6-k-v4.22
-    created: "2026-11-30T10:41:23.825225523Z"
+    created: "2026-11-30T12:50:43.267187754Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -1000,7 +1035,7 @@ entries:
     version: 1.4.6-k-v4.22
   - apiVersion: v2
     appVersion: 1.4.4-rc1-r-v4.22
-    created: "2026-11-30T10:41:23.823340661Z"
+    created: "2026-11-30T12:50:43.264241307Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -1015,7 +1050,7 @@ entries:
     version: 1.4.4-rc1-r-v4.22
   - apiVersion: v2
     appVersion: 1.4.3-rc3-r-v4.22
-    created: "2026-11-30T10:41:23.821401306Z"
+    created: "2026-11-30T12:50:43.261636032Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -1030,7 +1065,7 @@ entries:
     version: 1.4.3-rc3-r-v4.22
   - apiVersion: v2
     appVersion: 1.4.3-rc2-r-v4.22
-    created: "2026-11-30T10:41:23.818429654Z"
+    created: "2026-11-30T12:50:43.258611276Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -1045,7 +1080,7 @@ entries:
     version: 1.4.3-rc2-r-v4.22
   - apiVersion: v2
     appVersion: 1.4.3-rc1-r-v4.22
-    created: "2026-11-30T10:41:23.816566384Z"
+    created: "2026-11-30T12:50:43.255707061Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -1060,7 +1095,7 @@ entries:
     version: 1.4.3-rc1-r-v4.22
   - apiVersion: v2
     appVersion: 1.3.7-rc1-r-v4.21
-    created: "2026-11-30T10:41:23.814069325Z"
+    created: "2026-11-30T12:50:43.252826491Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -1075,7 +1110,7 @@ entries:
     version: 1.3.7-rc1-r-v4.21
   - apiVersion: v2
     appVersion: 0.0.0
-    created: "2026-11-30T10:41:23.811803156Z"
+    created: "2026-11-30T12:50:43.249971528Z"
     dependencies:
     - condition: tools.vault.enable
       name: vault
@@ -1091,7 +1126,7 @@ entries:
   tools-operators:
   - apiVersion: v2
     appVersion: 1.6.1-rc4-k-v4.22
-    created: "2026-11-30T10:41:23.883076488Z"
+    created: "2026-11-30T12:50:43.346794005Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 461ac5ca9f7f17185f14810e3c5c9f190c90b1e056ab336a4368c21a5e52dfaa
     name: tools-operators
@@ -1101,7 +1136,7 @@ entries:
     version: 1.6.1-rc4-k-v4.22
   - apiVersion: v2
     appVersion: 1.6.0-rc2-k-v4.22
-    created: "2026-11-30T10:41:23.882906Z"
+    created: "2026-11-30T12:50:43.346582744Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: f4ecc8cd3fafd0f61f4cd5c017c95232aaa0ae605055ad3b8d702b2f268da8f6
     name: tools-operators
@@ -1111,7 +1146,7 @@ entries:
     version: 1.6.0-rc2-k-v4.22
   - apiVersion: v2
     appVersion: 1.6.0-rc1-k-v4.22
-    created: "2026-11-30T10:41:23.882755653Z"
+    created: "2026-11-30T12:50:43.346351694Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 453f05cefa5ab8f628b445835e909d1d7ebc04dcbf350bcb89f02c5aeae06bd2
     name: tools-operators
@@ -1120,8 +1155,18 @@ entries:
     - tools-operators-1.6.0-rc1-k-v4.22.tgz
     version: 1.6.0-rc1-k-v4.22
   - apiVersion: v2
+    appVersion: 1.5.5-rc2-k-v4.22
+    created: "2026-11-30T12:50:43.34608404Z"
+    description: A Helm chart containing operators tools needed for testing Kuadrant
+    digest: 7915e2c9e00d5c764c80d75ab95bc5b36d71d45eb8560d58f6ac0bad3e59d0cd
+    name: tools-operators
+    type: application
+    urls:
+    - tools-operators-1.5.5-rc2-k-v4.22.tgz
+    version: 1.5.5-rc2-k-v4.22
+  - apiVersion: v2
     appVersion: 1.5.4-rc1-k-v4.21
-    created: "2026-11-30T10:41:23.882604424Z"
+    created: "2026-11-30T12:50:43.345865779Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: ecf798124ccf7690ec23d107ca2f390fc750f49e88decd224f7bb9c1c367d426
     name: tools-operators
@@ -1131,7 +1176,7 @@ entries:
     version: 1.5.4-rc1-k-v4.21
   - apiVersion: v2
     appVersion: 1.5.3-rc1-k-v4.22
-    created: "2026-11-30T10:41:23.882453656Z"
+    created: "2026-11-30T12:50:43.345647077Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 9a0178a71b4dc3e5c2c67ca268c1fa66cb2664773019e869b38dff7a96ddc6c2
     name: tools-operators
@@ -1141,7 +1186,7 @@ entries:
     version: 1.5.3-rc1-k-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc7-r-v4.22
-    created: "2026-11-30T10:41:23.882302097Z"
+    created: "2026-11-30T12:50:43.345424549Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 5849b00d71cf09b833fadd0d30430e093668bdc84ad13446a93d7da69db1a133
     name: tools-operators
@@ -1151,7 +1196,7 @@ entries:
     version: 1.5.0-rc7-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc7-r-v4.21
-    created: "2026-11-30T10:41:23.882146581Z"
+    created: "2026-11-30T12:50:43.345166629Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 1842d0d0f544510060aadfe1cc3e7811c7b8485d76bb881face944e29518d026
     name: tools-operators
@@ -1161,7 +1206,7 @@ entries:
     version: 1.5.0-rc7-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc7-r-v4.20
-    created: "2026-11-30T10:41:23.881995773Z"
+    created: "2026-11-30T12:50:43.344926206Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: e5ff4fc607d8a720af211440c5abd75c15c893e01c380da24f5cab57c317268d
     name: tools-operators
@@ -1171,7 +1216,7 @@ entries:
     version: 1.5.0-rc7-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc6-r-v4.22
-    created: "2026-11-30T10:41:23.881832426Z"
+    created: "2026-11-30T12:50:43.344683358Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 3147b7c0ec25ac5ec9151665b5258e2c26d6261cb593815481f35792176b55b1
     name: tools-operators
@@ -1181,7 +1226,7 @@ entries:
     version: 1.5.0-rc6-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc6-r-v4.21
-    created: "2026-11-30T10:41:23.881679064Z"
+    created: "2026-11-30T12:50:43.343585647Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: efab680d4b8ad73e08871c615dbb70a313f4c39e7e5e2d5bfa052fcb2dbdbe1b
     name: tools-operators
@@ -1191,7 +1236,7 @@ entries:
     version: 1.5.0-rc6-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc6-r-v4.20
-    created: "2026-11-30T10:41:23.88152465Z"
+    created: "2026-11-30T12:50:43.343361537Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 75b72cece25a2beebe759dbb6b4462c67bef2133c5b0a6434b644312d0eea987
     name: tools-operators
@@ -1201,7 +1246,7 @@ entries:
     version: 1.5.0-rc6-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc5-r-v4.22
-    created: "2026-11-30T10:41:23.881367212Z"
+    created: "2026-11-30T12:50:43.343100623Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 98c793c69800711050868cb8ac53d08c2b40993117537ac129e52ef2c14321c2
     name: tools-operators
@@ -1211,7 +1256,7 @@ entries:
     version: 1.5.0-rc5-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc5-r-v4.21
-    created: "2026-11-30T10:41:23.881185347Z"
+    created: "2026-11-30T12:50:43.342844546Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 2d6e8bdb01b80cafea9bdf78abdefb2d1fea393cb926ecf7e21fedec6f0070f0
     name: tools-operators
@@ -1221,7 +1266,7 @@ entries:
     version: 1.5.0-rc5-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc5-r-v4.20
-    created: "2026-11-30T10:41:23.880944292Z"
+    created: "2026-11-30T12:50:43.342508121Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 265af0c18a94e2a83ef652eeef9997374b8d799cdd33029cb8c94e56c82f9372
     name: tools-operators
@@ -1231,7 +1276,7 @@ entries:
     version: 1.5.0-rc5-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc4-r-v4.22
-    created: "2026-11-30T10:41:23.880286001Z"
+    created: "2026-11-30T12:50:43.342115142Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: c8b001fdb4b3766aa44293ea363c9dade793f720ddfb917863417fe882b49710
     name: tools-operators
@@ -1241,7 +1286,7 @@ entries:
     version: 1.5.0-rc4-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc4-r-v4.21
-    created: "2026-11-30T10:41:23.880129574Z"
+    created: "2026-11-30T12:50:43.341905394Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: d19e1fa7de9224bca188308d0757dc3d6e892ce23003249cea4e79a69e9e1472
     name: tools-operators
@@ -1251,7 +1296,7 @@ entries:
     version: 1.5.0-rc4-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc4-r-v4.20
-    created: "2026-11-30T10:41:23.879979147Z"
+    created: "2026-11-30T12:50:43.341666993Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 22a83eb9b2d52fbed5e878c00d315f4b9c1b5705ae55f8bb8e17e9c349751b9f
     name: tools-operators
@@ -1261,7 +1306,7 @@ entries:
     version: 1.5.0-rc4-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc3-r-v4.22
-    created: "2026-11-30T10:41:23.879821779Z"
+    created: "2026-11-30T12:50:43.341445216Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 3cf1fa1c288f8e0141be51e7e4f62e122a9867757eb210d11a679123ea6da87d
     name: tools-operators
@@ -1271,7 +1316,7 @@ entries:
     version: 1.5.0-rc3-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc3-r-v4.21
-    created: "2026-11-30T10:41:23.879671431Z"
+    created: "2026-11-30T12:50:43.341217701Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: c597563e9eb85c5eeb250244695a834e8acb1bdbf52453098583ca0b90008f5d
     name: tools-operators
@@ -1281,7 +1326,7 @@ entries:
     version: 1.5.0-rc3-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc3-r-v4.20
-    created: "2026-11-30T10:41:23.879519962Z"
+    created: "2026-11-30T12:50:43.341000492Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 61c474f2aa0849bc0c0d2e39aa0546405ad1458b83a27062b32ec6bd2e5e8130
     name: tools-operators
@@ -1291,7 +1336,7 @@ entries:
     version: 1.5.0-rc3-r-v4.20
   - apiVersion: v2
     appVersion: 1.5.0-rc2-r-v4.22
-    created: "2026-11-30T10:41:23.879350796Z"
+    created: "2026-11-30T12:50:43.340756693Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 7b44f57d22e49c2ad0e4b39256c30ed9bda7846a897c021e540cc86642440bdf
     name: tools-operators
@@ -1301,7 +1346,7 @@ entries:
     version: 1.5.0-rc2-r-v4.22
   - apiVersion: v2
     appVersion: 1.5.0-rc2-r-v4.21
-    created: "2026-11-30T10:41:23.879198355Z"
+    created: "2026-11-30T12:50:43.340532122Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: c28342bb6b68f381848d72cb9d9471396bacb1cb289c2e513300f908a92032db
     name: tools-operators
@@ -1311,7 +1356,7 @@ entries:
     version: 1.5.0-rc2-r-v4.21
   - apiVersion: v2
     appVersion: 1.5.0-rc2-r-v4.20
-    created: "2026-11-30T10:41:23.879046505Z"
+    created: "2026-11-30T12:50:43.34027903Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 1aa4ab18ffad82a1457859534014efb8d5482a6b5e4fe931f2473b61e5a49eb5
     name: tools-operators
@@ -1321,7 +1366,7 @@ entries:
     version: 1.5.0-rc2-r-v4.20
   - apiVersion: v2
     appVersion: 1.4.7-rc1-k-v4.21
-    created: "2026-11-30T10:41:23.878869527Z"
+    created: "2026-11-30T12:50:43.340049432Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 120c03179cf93809a1b0270281f0b2d99c9c431b9640d1e42f3e72ece61eda5a
     name: tools-operators
@@ -1331,7 +1376,7 @@ entries:
     version: 1.4.7-rc1-k-v4.21
   - apiVersion: v2
     appVersion: 1.4.6-k-v4.22
-    created: "2026-11-30T10:41:23.87871291Z"
+    created: "2026-11-30T12:50:43.339800075Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 7b7256e45f2037ddb16c1c07bf1913e81892428bd4513c5710dd24cd1f79a631
     name: tools-operators
@@ -1341,7 +1386,7 @@ entries:
     version: 1.4.6-k-v4.22
   - apiVersion: v2
     appVersion: 1.4.4-rc1-r-v4.22
-    created: "2026-11-30T10:41:23.878549303Z"
+    created: "2026-11-30T12:50:43.339373206Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: daf492f35378c93c99f356c9a11e2dc0f5ba8913ced9154e3489d845e6a772dd
     name: tools-operators
@@ -1351,7 +1396,7 @@ entries:
     version: 1.4.4-rc1-r-v4.22
   - apiVersion: v2
     appVersion: 1.4.3-rc3-r-v4.22
-    created: "2026-11-30T10:41:23.878392556Z"
+    created: "2026-11-30T12:50:43.338667593Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 77cccf03c01ecb598aa4c3b5a7771c4b9333acb19fe2f293fce340763d6297b1
     name: tools-operators
@@ -1361,7 +1406,7 @@ entries:
     version: 1.4.3-rc3-r-v4.22
   - apiVersion: v2
     appVersion: 1.4.3-rc2-r-v4.22
-    created: "2026-11-30T10:41:23.87822388Z"
+    created: "2026-11-30T12:50:43.338355394Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: ff812230c57000d7b4b958a6dc009b9b9de13597a6bce268dc3d0cb59a615ddc
     name: tools-operators
@@ -1371,7 +1416,7 @@ entries:
     version: 1.4.3-rc2-r-v4.22
   - apiVersion: v2
     appVersion: 1.4.3-rc1-r-v4.22
-    created: "2026-11-30T10:41:23.878060653Z"
+    created: "2026-11-30T12:50:43.338051126Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: e5e684a01985cfac532243fb6b66f9e7579198d14bfe85858315fb742959ca48
     name: tools-operators
@@ -1381,7 +1426,7 @@ entries:
     version: 1.4.3-rc1-r-v4.22
   - apiVersion: v2
     appVersion: 1.3.7-rc1-r-v4.21
-    created: "2026-11-30T10:41:23.877863335Z"
+    created: "2026-11-30T12:50:43.337786136Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: 96647185c72bf03cbc7560163b5f274a2c141c790ae6ba4009105b486169007d
     name: tools-operators
@@ -1391,7 +1436,7 @@ entries:
     version: 1.3.7-rc1-r-v4.21
   - apiVersion: v2
     appVersion: 0.0.0
-    created: "2026-11-30T10:41:23.877669491Z"
+    created: "2026-11-30T12:50:43.337565721Z"
     description: A Helm chart containing operators tools needed for testing Kuadrant
     digest: fb7ea9a74a4a92a8919369b8303aeaa5ef7df9c9aeecb541045ffc233a4a640b
     name: tools-operators
@@ -1399,4 +1444,4 @@ entries:
     urls:
     - tools-operators-0.0.0.tgz
     version: 0.0.0
-generated: "2026-11-30T10:41:23.615555344Z"
+generated: "2026-11-30T12:50:42.99055909Z"
