@@ -13,5 +13,5 @@ spec:
     - name: dragonfly
       port: 6379
       protocol: TCP
-  type: LoadBalancer
+  type: ClusterIP
 {{end}}
