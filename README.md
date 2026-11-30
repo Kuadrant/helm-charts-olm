@@ -37,6 +37,42 @@ If you choose to install tools charts:
 - Dragonfly
 - Valkey
 
+### Redis, Valkey, and Dragonfly access
+
+Redis, Valkey, and Dragonfly each use a `ClusterIP` Service and password authentication as user `default`.
+The chart generates a password in Secret `credential-redis` (key `REDIS_PASSWORD`)
+and reuses it on subsequent Helm upgrades. All three services share this Secret.
+
+On OpenShift, the chart automatically configures TLS and a passthrough Route.
+It copies the default IngressController's certificate and private key from
+`openshift-ingress` into Secret `redis-route-tls` in `tools.namespace` and runs
+the servers with TLS and password command-line options. If no custom
+`defaultCertificate` is configured, it uses `router-certs-default`. No new CA or
+certificate is generated.
+
+The Route hostname is always
+`redis.<apps domain>`, `valkey.<apps domain>`, or `dragonfly.<apps domain>`, using
+`spec.domain` from `Ingress.config.openshift.io/cluster`.
+Rendering requires cluster access and permission to read the Ingress configuration,
+default IngressController, and its certificate Secret. Use
+`helm template --dry-run=server` to preview; the output includes the private key.
+
+After the router certificate renews, run a Helm upgrade to refresh the shared copy.
+A certificate checksum triggers the enabled Deployments to roll out when the copy changes.
+All three use ephemeral storage, so restarting them loses their counters.
+
+Clients connect to `rediss://default:<password>@<service>.<apps domain>:443`
+with `redis`, `valkey`, or `dragonfly` as the service name, must send the hostname as
+TLS SNI, and must trust the certificate issuer. Each Route passes TLS through to
+its server, which serves the shared certificate. On non-OpenShift clusters, all three
+use password-authenticated plaintext TCP internally, with no Route. The testsuite
+automatically discovers the respective Route or internal Service and shared credentials.
+The shared Secrets are created when any of Redis, Valkey, or Dragonfly is enabled.
+
+If these Redis resources were previously created manually, Helm must adopt
+`credential-redis`, `redis-route-tls`, and the `redis` Route on
+upgrade (for example, with `--take-ownership`).
+
 # How to run
 
 1. Set up [values.yaml](./values.yaml) (and [tool values.yaml](values-tools.yaml))

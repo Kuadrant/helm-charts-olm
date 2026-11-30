@@ -1,0 +1,22 @@
+{{- if and .Values.tools.dragonfly.enable .Values.tools.openshift }}
+{{- $ingress := lookup "config.openshift.io/v1" "Ingress" "" "cluster" }}
+{{- if not $ingress }}
+{{- fail "Dragonfly Route requires cluster access to discover the OpenShift apps domain" }}
+{{- else }}
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: dragonfly
+  namespace: {{ .Values.tools.namespace }}
+spec:
+  host: {{ printf "dragonfly.%s" (required "OpenShift Ingress cluster.spec.domain must be set" $ingress.spec.domain) | quote }}
+  to:
+    kind: Service
+    name: dragonfly
+  port:
+    targetPort: dragonfly
+  tls:
+    termination: passthrough
+    insecureEdgeTerminationPolicy: None
+{{- end }}
+{{- end }}

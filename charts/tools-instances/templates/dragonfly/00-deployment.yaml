@@ -14,6 +14,10 @@ spec:
   strategy: {}
   template:
     metadata:
+      {{- if .Values.tools.openshift }}
+      annotations:
+        checksum/redis-tls: {{ include (print $.Template.BasePath "/redis/05-tls-secret.yaml") . | sha256sum }}
+      {{- end }}
       labels:
         app: dragonfly
     spec:
@@ -23,6 +27,18 @@ spec:
           args:
             - "--maxmemory"
             - "256mb"
+            - "--requirepass=$(REDIS_PASSWORD)"
+            {{- if .Values.tools.openshift }}
+            - "--tls"
+            - "--tls_cert_file=/etc/dragonfly/tls/tls.crt"
+            - "--tls_key_file=/etc/dragonfly/tls/tls.key"
+            {{- end }}
+          env:
+            - name: REDIS_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: credential-redis
+                  key: REDIS_PASSWORD
           ports:
             - containerPort: 6379
           resources:
@@ -35,7 +51,17 @@ spec:
           volumeMounts:
             - name: data
               mountPath: /data
+            {{- if .Values.tools.openshift }}
+            - name: tls
+              mountPath: /etc/dragonfly/tls
+              readOnly: true
+            {{- end }}
       volumes:
         - name: data
           emptyDir: {}
+        {{- if .Values.tools.openshift }}
+        - name: tls
+          secret:
+            secretName: redis-route-tls
+        {{- end }}
 {{end}}
