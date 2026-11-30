@@ -14,18 +14,41 @@ spec:
   strategy: {}
   template:
     metadata:
+      {{- if .Values.tools.openshift }}
+      annotations:
+        checksum/redis-tls: {{ include (print $.Template.BasePath "/redis/05-tls-secret.yaml") . | sha256sum }}
+      {{- end }}
       labels:
         app: redis
     spec:
       containers:
         - image: {{ .Values.tools.redis.image }}
           name: redis
+          command:
+            - redis-server
           args:
             - "--maxmemory"
             - "256mb"
+            - "--requirepass"
+            - "$(REDIS_PASSWORD)"
+            {{- if .Values.tools.openshift }}
+            - "--port"
+            - "0"
+            - "--tls-port"
+            - "6379"
+            - "--tls-cert-file"
+            - "/etc/redis/tls/tls.crt"
+            - "--tls-key-file"
+            - "/etc/redis/tls/tls.key"
+            - "--tls-auth-clients"
+            - "no"
+            {{- end }}
           env:
-            - name: REDIS_PORT
-              value: "6379"
+            - name: REDIS_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: credential-redis
+                  key: REDIS_PASSWORD
           ports:
             - containerPort: 6379
           resources:
@@ -38,7 +61,17 @@ spec:
           volumeMounts:
             - name: data
               mountPath: /data
+            {{- if .Values.tools.openshift }}
+            - name: tls
+              mountPath: /etc/redis/tls
+              readOnly: true
+            {{- end }}
       volumes:
         - name: data
           emptyDir: {}
+        {{- if .Values.tools.openshift }}
+        - name: tls
+          secret:
+            secretName: redis-route-tls
+        {{- end }}
 {{end}}

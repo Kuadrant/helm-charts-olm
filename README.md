@@ -37,6 +37,40 @@ If you choose to install tools charts:
 - Dragonfly
 - Valkey
 
+### Redis access
+
+Redis uses a `ClusterIP` Service and password authentication as user `default`.
+The chart generates a password in Secret `credential-redis` (key `REDIS_PASSWORD`)
+and reuses it on subsequent Helm upgrades.
+
+On OpenShift, the chart automatically configures TLS and a passthrough Route.
+It copies the default IngressController's certificate and private key from
+`openshift-ingress` into Secret `redis-route-tls` in `tools.namespace` and runs
+`redis-server` directly with TLS and password command-line options. If no custom
+`defaultCertificate` is configured, it uses `router-certs-default`. No new CA or
+certificate is generated.
+
+The Route hostname is always
+`redis.<apps domain>`, using `spec.domain` from `Ingress.config.openshift.io/cluster`.
+Rendering requires cluster access and permission to read the Ingress configuration,
+default IngressController, and its certificate Secret. Use
+`helm template --dry-run=server` to preview; the output includes the private key.
+
+After the router certificate renews, run a Helm upgrade to refresh Redis's copy.
+A certificate checksum triggers a Redis rollout when the copy changes. Redis uses
+ephemeral storage, so restarting it loses its counters.
+
+Clients connect to `rediss://default:<password>@redis.<apps domain>:443`, must send the
+hostname as TLS SNI, and must trust the certificate issuer. The Route passes TLS
+through to Redis, which serves the copied certificate. On non-OpenShift clusters,
+Redis uses password-authenticated plaintext TCP internally, with no Route.
+Testsuite Redis URL configuration must be updated explicitly: its current
+LoadBalancer discovery does not discover this Route or its credentials.
+
+If these Redis resources were previously created manually, Helm must adopt
+`credential-redis`, `redis-route-tls`, and the `redis` Route on
+upgrade (for example, with `--take-ownership`).
+
 # How to run
 
 1. Set up [values.yaml](./values.yaml) (and [tool values.yaml](values-tools.yaml))

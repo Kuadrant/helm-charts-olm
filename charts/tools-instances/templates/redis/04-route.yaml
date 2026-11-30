@@ -1,0 +1,22 @@
+{{- if and .Values.tools.redis.enable .Values.tools.openshift }}
+{{- $ingress := lookup "config.openshift.io/v1" "Ingress" "" "cluster" }}
+{{- if not $ingress }}
+{{- fail "Redis Route requires cluster access to discover the OpenShift apps domain" }}
+{{- else }}
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: redis
+  namespace: {{ .Values.tools.namespace }}
+spec:
+  host: {{ printf "redis.%s" (required "OpenShift Ingress cluster.spec.domain must be set" $ingress.spec.domain) | quote }}
+  to:
+    kind: Service
+    name: redis
+  port:
+    targetPort: redis
+  tls:
+    termination: passthrough
+    insecureEdgeTerminationPolicy: None
+{{- end }}
+{{- end }}
