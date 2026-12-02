@@ -24,6 +24,6 @@ appVersion: "0.0.0"
 
 dependencies:
   - name: vault
-    version: 0.32.0
+    version: 0.35.0
     repository: https://helm.releases.hashicorp.com
     condition: tools.vault.enable
