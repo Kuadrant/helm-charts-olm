@@ -8,7 +8,7 @@ cd "$(dirname "$0")"
 additional_flags=''
 
 if [[ "$1" == "-k" ]]; then
-    additional_flags+=" --set tools.keycloak.keycloakProvider=deployment"
+    additional_flags+=" --set tools.openshift=false --set tools.keycloak.keycloakProvider=deployment"
 fi
 
 echo "--Installing tools operators"

@@ -20,12 +20,19 @@ spec:
       containers:
         - image: {{ .Values.tools.redis.image }}
           name: redis
+          command:
+            - redis-server
           args:
             - "--maxmemory"
             - "256mb"
+            - "--requirepass"
+            - "$(REDIS_PASSWORD)"
           env:
-            - name: REDIS_PORT
-              value: "6379"
+            - name: REDIS_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: credential-redis
+                  key: REDIS_PASSWORD
           ports:
             - containerPort: 6379
           resources:
